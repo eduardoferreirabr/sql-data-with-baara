@@ -1,0 +1,71 @@
+# Compressed course archives (already extracted in subdirectories)
+*.zip
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Database runtime, storage & local dump files
+# Note: *.bak and *.csv are intentionally NOT ignored because course datasets include them
+*.mdf
+*.ldf
+*.ndf
+*.trn
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# Local Docker database volumes
+pgdata/
+mysql-data/
+mssql-data/
+docker-data/
+
+# Credentials & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# SQL IDEs & database clients
+.dbeaver/
+.azuredatastudio/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp
+
+# OS generated files
+# Linux
+.directory
+.Trash-*
+.fuse_hidden*
+.nfs*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
